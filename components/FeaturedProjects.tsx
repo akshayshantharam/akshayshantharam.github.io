@@ -2,11 +2,11 @@
 
 const projects = [
     {
-    title: "Eye Movements as Indicators of Student IQ",
+    title: "Student IQ Using Eye Movements",
     year: "2025",
     description:
-    "https://akshayshantharam.github.io/EMBASE-Student-Engagement/",
-
+    "",
+    link: "https://akshayshantharam.github.io/EMBASE-Student-Engagement/"
     tech: [
       
     ],
@@ -159,9 +159,18 @@ export default function FeaturedProjects() {
 
                   <div className="mt-10 flex gap-5">
 
-                    <button className="rounded-xl bg-blue-600 px-6 py-3 font-semibold text-white transition hover:bg-blue-500">
-                      View Project
-                    </button>
+{/* View Project - Display only when link is available */}
+  {project.link && (
+    <a
+      href={project.link}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-block rounded-xl bg-blue-600 px-6 py-3 font-semibold text-white transition hover:bg-blue-500"
+    >
+      View Project
+    </a>
+  )}
+
 
                     <button className="rounded-xl border border-white/10 px-6 py-3 font-semibold text-white transition hover:bg-white/5">
                       Publication
