@@ -6,11 +6,7 @@ const projects = [
     year: "2025",
     description:
     "",
-    link: "https://akshayshantharam.github.io/EMBASE-Student-Engagement/"
-    tech: [
-      
-    ],
-
+    link: "https://akshayshantharam.github.io/EMBASE-Student-Engagement/",
     color: "from-orange-500 to-red-500",
   },
   {
