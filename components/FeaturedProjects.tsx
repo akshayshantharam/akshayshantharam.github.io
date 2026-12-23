@@ -7,6 +7,7 @@ const projects = [
     description:
     "",
     link: "https://akshayshantharam.github.io/EMBASE-Student-Engagement/",
+        tech: ["PyTorch", "CNN", "Vision AI", "Eye Tracking", "Healthcare AI"],
     color: "from-orange-500 to-red-500",
   },
   {
