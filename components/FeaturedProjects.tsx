@@ -2,12 +2,12 @@
 
 const projects = [
     {
-    title: "Student IQ Using Eye Movements",
+    title: "Eye IQ",
     year: "2025",
     description:
-    "",
+    "Student IQ Using Eye Movements",
     link: "https://akshayshantharam.github.io/EMBASE-Student-Engagement/",
-        tech: ["PyTorch", "CNN", "Vision AI", "Eye Tracking", "Healthcare AI"],
+        tech: ["IQ", "Eyemovements", "Quiz", "Eye Tracking", "Healthcare AI"],
     color: "from-orange-500 to-red-500",
   },
   {
