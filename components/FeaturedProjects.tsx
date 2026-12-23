@@ -1,6 +1,18 @@
 "use client";
 
 const projects = [
+    {
+    title: "Eye Movements as Indicators of Student IQ",
+    year: "2025",
+    description:
+    "https://akshayshantharam.github.io/EMBASE-Student-Engagement/",
+
+    tech: [
+      
+    ],
+
+    color: "from-orange-500 to-red-500",
+  },
   {
     title: "iAOI",
     year: "2023",
